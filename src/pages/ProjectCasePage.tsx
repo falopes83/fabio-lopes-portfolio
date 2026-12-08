@@ -2454,11 +2454,11 @@ const technodeSections: CaseSection[] = [
     title: 'Uma identidade neon para um tema que costuma ser cinza.',
     intro:
       'Produtos de recrutamento costumam ser corporativos e frios, e reforçam a sensação de "preciso arrumar um emprego". O Technode foi propositalmente na direção oposta: uma estética retrô e neon, inspirada nos games e no visual dos anos 80, com pôr do sol, ciano e rosa.',
-    extraParagraphs: [
-      'A ideia é mudar o clima da busca. Em vez de peso e cobrança, um convite mais amistoso: já que o desafio está aqui, que seja encarado com leveza e até com um pouco de diversão.',
-    ],
     complement:
+      'A ideia é mudar o clima da busca. Em vez de peso e cobrança, um convite mais amistoso: já que o desafio está aqui, que seja encarado com leveza e até com um pouco de diversão.',
+    extraParagraphs: [
       'Para manter a leitura confortável, o fundo recebe um véu escuro, os metadados usam fonte monoespaçada e cada empresa ganha um degradê próprio nos cards, o que ajuda a reconhecer vagas da mesma empresa de relance.',
+    ],
     visual: 'technode-identity',
   },
   {
