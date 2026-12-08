@@ -2390,6 +2390,7 @@ const technodeSections: CaseSection[] = [
     complement:
       'O Technode nasceu de uma ideia simples: inverter essa lógica. A pessoa envia o currículo uma única vez e o produto faz a curadoria, mostrando as vagas abertas que realmente combinam com a sua experiência.',
     extraParagraphs: [
+      'Quem procura emprego já vive um momento de ansiedade e tensão. Por isso, a ideia central é que a pessoa não precise se preocupar com formulários: basta usar o próprio currículo, a ferramenta de apresentação que ela já tem, de forma simples e clara, e ter a segurança de que pode ter chances reais em alguma vaga.',
       'É um produto próprio, idealizado e construído por mim, que está em desenvolvimento e evolui a cada nova versão publicada.',
     ],
     visual: 'technode-context',
@@ -2419,7 +2420,7 @@ const technodeSections: CaseSection[] = [
     label: 'Usabilidade',
     title: 'Do CV às vagas, sem formulário no caminho.',
     intro:
-      'A primeira tela pede uma única ação: soltar o currículo. O cadastro vem depois, com link de acesso por e-mail ou conta Google, para que a pessoa veja valor antes de criar uma conta.',
+      'A primeira tela pede uma única ação: soltar o currículo. Nada de formulários longos para quem já está sob pressão. O cadastro vem depois, com link de acesso por e-mail ou conta Google, para que a pessoa veja suas chances reais antes de criar uma conta.',
     complement:
       'Cada vaga recebe uma nota de S a D. Um toque na nota abre o motivo, separado em cargo, competências, senioridade e localidade, para que a pessoa entenda por que aquela vaga apareceu para ela.',
     extraParagraphs: [
@@ -2452,9 +2453,12 @@ const technodeSections: CaseSection[] = [
     label: 'Identidade visual',
     title: 'Uma identidade neon para um tema que costuma ser cinza.',
     intro:
-      'Produtos de recrutamento costumam ser corporativos e frios. O Technode adotou uma estética retrô e neon, com pôr do sol, ciano e rosa, para tornar a busca mais leve e fácil de lembrar.',
+      'Produtos de recrutamento costumam ser corporativos e frios, e reforçam a sensação de "preciso arrumar um emprego". O Technode foi propositalmente na direção oposta: uma estética retrô e neon, inspirada nos games e no visual dos anos 80, com pôr do sol, ciano e rosa.',
     complement:
+      'A ideia é mudar o clima da busca. Em vez de peso e cobrança, um convite mais amistoso: já que o desafio está aqui, que seja encarado com leveza e até com um pouco de diversão.',
+    extraParagraphs: [
       'Para manter a leitura confortável, o fundo recebe um véu escuro, os metadados usam fonte monoespaçada e cada empresa ganha um degradê próprio nos cards, o que ajuda a reconhecer vagas da mesma empresa de relance.',
+    ],
     visual: 'technode-identity',
   },
   {
