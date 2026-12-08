@@ -1,5 +1,5 @@
 import { useI18n } from '../i18n';
-import { ProjectCard } from './ProjectCard';
+import { FeaturedProjectCard, ProjectCard } from './ProjectCard';
 import { ScrollReveal } from './ScrollReveal';
 
 export function ProjectsSection() {
@@ -33,10 +33,15 @@ export function ProjectsSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-x-8 gap-y-16 md:grid-cols-2">
-          {t.projects.map((project, index) => (
-            <ScrollReveal key={project.title} delay={index * 110}>
-              <ProjectCard index={index} project={project} />
+        {/* O primeiro projeto da lista é o mais recente e ganha destaque em largura total. */}
+        <ScrollReveal className="mt-12 block">
+          <FeaturedProjectCard index={0} project={t.projects[0]} />
+        </ScrollReveal>
+
+        <div className="mt-20 grid gap-x-8 gap-y-16 md:grid-cols-2">
+          {t.projects.slice(1).map((project, offset) => (
+            <ScrollReveal key={project.title} delay={offset * 110}>
+              <ProjectCard index={offset + 1} project={project} />
             </ScrollReveal>
           ))}
         </div>

@@ -198,9 +198,10 @@ export function Header() {
                     <a
                       key={project.title}
                       href={getLocalizedHref(language, `/projetos/${projectSlugs[index]}`)}
-                      className="block rounded px-3 py-3 font-display text-sm font-bold text-[var(--blue-padrao)] transition hover:bg-[var(--blue-claro)] dark:text-white dark:hover:bg-white/10"
+                      className="flex items-center justify-between gap-2 rounded px-3 py-3 font-display text-sm font-bold text-[var(--blue-padrao)] transition hover:bg-[var(--blue-claro)] dark:text-white dark:hover:bg-white/10"
                     >
-                      {project.title}
+                      <span>{project.title}</span>
+                      {index === 0 && <NewProjectBadge label={t.projectsIntro.newShort} />}
                     </a>
                   ))}
                 </div>
@@ -257,9 +258,10 @@ export function Header() {
                         key={project.title}
                         href={getLocalizedHref(language, `/projetos/${projectSlugs[index]}`)}
                         onClick={() => setIsOpen(false)}
-                        className="py-1 font-display text-xs font-semibold text-[var(--cinza-escuro)] transition-colors duration-300 hover:text-teal dark:text-white dark:hover:text-[var(--tradewind-border)]"
+                        className="flex items-center gap-2 py-1 font-display text-xs font-semibold text-[var(--cinza-escuro)] transition-colors duration-300 hover:text-teal dark:text-white dark:hover:text-[var(--tradewind-border)]"
                       >
                         {project.title}
+                        {index === 0 && <NewProjectBadge label={t.projectsIntro.newShort} />}
                       </a>
                     ))}
                   </div>
@@ -298,5 +300,13 @@ export function Header() {
         </div>
       )}
     </header>
+  );
+}
+
+function NewProjectBadge({ label }: { label: string }) {
+  return (
+    <span className="shrink-0 rounded-full bg-[var(--tradewind-padrao)] px-2 py-0.5 font-sans text-[10px] font-bold uppercase leading-4 tracking-[0.04em] text-[var(--blue-escuro)]">
+      {label}
+    </span>
   );
 }
