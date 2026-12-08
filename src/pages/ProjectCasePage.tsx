@@ -2391,6 +2391,7 @@ const technodeSections: CaseSection[] = [
       'O Technode nasceu de uma ideia simples: inverter essa lógica. A pessoa envia o currículo uma única vez e o produto faz a curadoria, mostrando as vagas abertas que realmente combinam com a sua experiência.',
     extraParagraphs: [
       'Quem procura emprego já vive um momento de ansiedade e tensão. Por isso, a ideia central é que a pessoa não precise se preocupar com formulários: basta usar o próprio currículo, a ferramenta de apresentação que ela já tem, de forma simples e clara, e ter a segurança de que pode ter chances reais em alguma vaga.',
+      'O nome veio de um domínio que eu já tinha. A ideia foi aproveitá-lo para criar um nó de tecnologia: um ponto de conexão entre pessoas e vagas. O Technode começa pelas áreas de Criação e TI, com uma estrutura pensada para se expandir para outros departamentos.',
       'É um produto próprio, idealizado e construído por mim, que está em desenvolvimento e evolui a cada nova versão publicada.',
     ],
     visual: 'technode-context',
