@@ -1,12 +1,18 @@
 import {
   ArrowLeft,
   BadgeDollarSign,
+  BriefcaseBusiness,
   CalendarDays,
+  Clock,
   Component,
   FileText,
+  FileUser,
+  Gauge,
   GraduationCap,
   Headset,
   Home,
+  ListChecks,
+  Lock,
   Minus,
   MousePointer2,
   Network,
@@ -14,7 +20,11 @@ import {
   Plus,
   Receipt,
   Route,
+  Search,
+  ShieldCheck,
   Smartphone,
+  Sparkles,
+  Target,
   UserRoundCog,
   Users,
   WalletCards,
@@ -63,6 +73,65 @@ type CaseImpactContent = {
 
 const caseTextTranslations: Record<Exclude<Language, 'pt'>, Record<string, string>> = {
   en: {
+    'Produto próprio · Recrutamento e carreira': 'Own product · Recruitment and career',
+    'Technode — Curadoria de vagas': 'Technode — Job curation',
+    "Um produto que lê o currículo de cada pessoa e mostra as vagas abertas que combinam com ela, explicando o porquê de cada recomendação.": "A product that reads each person's résumé and shows the open positions that match it, explaining the reason behind every recommendation.",
+    'Idealização do produto': 'Product conception',
+    'Status': 'Status',
+    'Em construção': 'In progress',
+    'Para quem': 'Who it is for',
+    'Criador de CV': 'Résumé builder',
+    'Experiência mobile': 'Mobile experience',
+    'Identidade visual': 'Visual identity',
+    Privacidade: 'Privacy',
+    'O que a pessoa precisa': 'What people need',
+    'Profissionais em busca de recolocação': 'Professionals looking for a new job',
+    'Quem quer mudar de empresa sem perder tempo': 'People who want to change companies without wasting time',
+    'Quem ainda não tem um currículo atualizado': 'People who do not have an updated résumé yet',
+    'Pessoas que procuram vagas pelo celular': 'People who search for jobs on their phones',
+    'Encontrar vagas que combinam com o seu perfil': 'Find jobs that match their profile',
+    'Entender por que uma vaga combina ou não': 'Understand why a job is or is not a match',
+    'Acompanhar as candidaturas em um só lugar': 'Track applications in one place',
+    'Ter um CV pronto para os sistemas de triagem': 'Have a résumé ready for applicant tracking systems',
+    'Saber que seus dados pessoais estão protegidos': 'Know that their personal data is protected',
+    'Concepção do produto e recorte do MVP': 'Product concept and MVP scope',
+    'Arquitetura da informação e jornadas': 'Information architecture and journeys',
+    'UX/UI para desktop e celular': 'UX/UI for desktop and mobile',
+    'Nome, logo e identidade visual': 'Name, logo and visual identity',
+    'Regras da nota de compatibilidade': 'Match score rules',
+    'Privacidade e LGPD desde o início': 'Privacy and data protection from day one',
+    'Envie o currículo': 'Send your résumé',
+    'Veja as vagas com nota': 'See jobs with a score',
+    'Acompanhe as candidaturas': 'Track your applications',
+    'Comece do zero ou importe': 'Start from scratch or import',
+    'Edite com prévia ao vivo': 'Edit with a live preview',
+    'Baixe o PDF pronto': 'Download the ready PDF',
+    'Logo do Technode': 'Technode logo',
+    'Paleta de cores': 'Color palette',
+    'Noite': 'Night',
+    'Rosa': 'Pink',
+    'Laranja': 'Orange',
+    'Ciano': 'Cyan',
+    'Roxo': 'Purple',
+    'Títulos e marca': 'Headings and brand',
+    'Textos e interface': 'Body text and interface',
+    'Metadados, filtros e etiquetas': 'Metadata, filters and tags',
+    'Como os dados são tratados': 'How data is handled',
+    'Nome, contatos e documentos não saem do navegador': 'Name, contacts and documents never leave the browser',
+    'Consentimento claro antes de enviar o CV': 'Clear consent before sending the résumé',
+    'Política e termos em linguagem simples': 'Policy and terms in plain language',
+    'Baixar ou excluir todos os dados a qualquer momento': 'Download or delete all data at any time',
+    'Para quem busca vaga': 'For job seekers',
+    'Menos tempo procurando': 'Less time searching',
+    'Um único envio de currículo substitui horas de buscas repetidas em diferentes portais.': 'A single résumé upload replaces hours of repeated searches across different job boards.',
+    'Para a decisão': 'For decisions',
+    'Candidaturas mais certeiras': 'More targeted applications',
+    'A nota explicada ajuda a pessoa a priorizar as vagas com mais chance de avançar.': 'The explained score helps people prioritize the jobs with the best chance of moving forward.',
+    'Para a confiança': 'For trust',
+    'Dados sob controle': 'Data under control',
+    'Anonimização, consentimento e exclusão a qualquer momento deixam a pessoa no controle das suas informações.': 'Anonymization, consent and deletion at any time keep people in control of their information.',
+    'O Technode ainda está em construção, por isso os resultados serão medidos com o uso real. O produto foi desenhado para gerar impacto em três frentes.': 'Technode is still in progress, so results will be measured with real usage. The product was designed to create impact on three fronts.',
+    'Projeto em andamento: este case será atualizado com dados de uso e aprendizados das próximas versões.': 'Ongoing project: this case will be updated with usage data and learnings from upcoming versions.',
     Projetos: 'Projects',
     Voltar: 'Back',
     Contexto: 'Context',
@@ -442,6 +511,65 @@ const caseTextTranslations: Record<Exclude<Language, 'pt'>, Record<string, strin
     'Cards de planos': 'Plan cards',
   },
   es: {
+    'Produto próprio · Recrutamento e carreira': 'Producto propio · Reclutamiento y carrera',
+    'Technode — Curadoria de vagas': 'Technode — Curaduría de vacantes',
+    'Um produto que lê o currículo de cada pessoa e mostra as vagas abertas que combinam com ela, explicando o porquê de cada recomendação.': 'Un producto que lee el currículum de cada persona y muestra las vacantes abiertas que coinciden con ella, explicando el porqué de cada recomendación.',
+    'Idealização do produto': 'Concepción del producto',
+    'Status': 'Estado',
+    'Em construção': 'En construcción',
+    'Para quem': 'Para quién',
+    'Criador de CV': 'Creador de CV',
+    'Experiência mobile': 'Experiencia móvil',
+    'Identidade visual': 'Identidad visual',
+    Privacidade: 'Privacidad',
+    'O que a pessoa precisa': 'Lo que la persona necesita',
+    'Profissionais em busca de recolocação': 'Profesionales en busca de un nuevo empleo',
+    'Quem quer mudar de empresa sem perder tempo': 'Quien quiere cambiar de empresa sin perder tiempo',
+    'Quem ainda não tem um currículo atualizado': 'Quien todavía no tiene un currículum actualizado',
+    'Pessoas que procuram vagas pelo celular': 'Personas que buscan vacantes desde el celular',
+    'Encontrar vagas que combinam com o seu perfil': 'Encontrar vacantes que coinciden con su perfil',
+    'Entender por que uma vaga combina ou não': 'Entender por qué una vacante coincide o no',
+    'Acompanhar as candidaturas em um só lugar': 'Seguir las postulaciones en un solo lugar',
+    'Ter um CV pronto para os sistemas de triagem': 'Tener un CV listo para los sistemas de selección',
+    'Saber que seus dados pessoais estão protegidos': 'Saber que sus datos personales están protegidos',
+    'Concepção do produto e recorte do MVP': 'Concepción del producto y alcance del MVP',
+    'Arquitetura da informação e jornadas': 'Arquitectura de la información y recorridos',
+    'UX/UI para desktop e celular': 'UX/UI para escritorio y celular',
+    'Nome, logo e identidade visual': 'Nombre, logo e identidad visual',
+    'Regras da nota de compatibilidade': 'Reglas de la nota de compatibilidad',
+    'Privacidade e LGPD desde o início': 'Privacidad y protección de datos desde el inicio',
+    'Envie o currículo': 'Envía tu currículum',
+    'Veja as vagas com nota': 'Ve las vacantes con nota',
+    'Acompanhe as candidaturas': 'Sigue tus postulaciones',
+    'Comece do zero ou importe': 'Empieza de cero o importa',
+    'Edite com prévia ao vivo': 'Edita con vista previa en vivo',
+    'Baixe o PDF pronto': 'Descarga el PDF listo',
+    'Logo do Technode': 'Logo de Technode',
+    'Paleta de cores': 'Paleta de colores',
+    'Noite': 'Noche',
+    'Rosa': 'Rosa',
+    'Laranja': 'Naranja',
+    'Ciano': 'Cian',
+    'Roxo': 'Violeta',
+    'Títulos e marca': 'Títulos y marca',
+    'Textos e interface': 'Textos e interfaz',
+    'Metadados, filtros e etiquetas': 'Metadatos, filtros y etiquetas',
+    'Como os dados são tratados': 'Cómo se tratan los datos',
+    'Nome, contatos e documentos não saem do navegador': 'Nombre, contactos y documentos no salen del navegador',
+    'Consentimento claro antes de enviar o CV': 'Consentimiento claro antes de enviar el CV',
+    'Política e termos em linguagem simples': 'Política y términos en lenguaje simple',
+    'Baixar ou excluir todos os dados a qualquer momento': 'Descargar o eliminar todos los datos en cualquier momento',
+    'Para quem busca vaga': 'Para quien busca empleo',
+    'Menos tempo procurando': 'Menos tiempo buscando',
+    'Um único envio de currículo substitui horas de buscas repetidas em diferentes portais.': 'Un único envío del currículum reemplaza horas de búsquedas repetidas en distintos portales.',
+    'Para a decisão': 'Para la decisión',
+    'Candidaturas mais certeiras': 'Postulaciones más acertadas',
+    'A nota explicada ajuda a pessoa a priorizar as vagas com mais chance de avançar.': 'La nota explicada ayuda a priorizar las vacantes con más posibilidades de avanzar.',
+    'Para a confiança': 'Para la confianza',
+    'Dados sob controle': 'Datos bajo control',
+    'Anonimização, consentimento e exclusão a qualquer momento deixam a pessoa no controle das suas informações.': 'La anonimización, el consentimiento y la eliminación en cualquier momento dejan a la persona en control de su información.',
+    'O Technode ainda está em construção, por isso os resultados serão medidos com o uso real. O produto foi desenhado para gerar impacto em três frentes.': 'Technode todavía está en construcción, por eso los resultados se medirán con el uso real. El producto fue diseñado para generar impacto en tres frentes.',
+    'Projeto em andamento: este case será atualizado com dados de uso e aprendizados das próximas versões.': 'Proyecto en curso: este caso se actualizará con datos de uso y aprendizajes de las próximas versiones.',
     Projetos: 'Proyectos',
     Voltar: 'Volver',
     Contexto: 'Contexto',
@@ -836,6 +964,22 @@ type CaseSectionTranslation = Pick<CaseSection, 'label' | 'title' | 'intro'> & {
 
 const caseSectionFallbackTranslations: Record<Exclude<Language, 'pt'>, Record<string, CaseSectionTranslation>> = {
   en: {
+    'criador-cv': {
+      label: 'Résumé builder',
+      title: 'A résumé ready for applicant tracking systems.',
+      intro:
+        'Many people arrived without an updated résumé, so Technode gained a builder that can start from scratch, from the résumé already sent or from the LinkedIn profile PDF.',
+      complement:
+        'The preview updates while editing, and the final PDF uses a single column, selectable text and common section titles, the format screening systems read best.',
+    },
+    privacidade: {
+      label: 'Privacy',
+      title: "A résumé carries a person's life.",
+      intro:
+        'Name, phone, address and documents do not need to leave the browser for the product to find jobs. Before analysis, the résumé text is anonymized.',
+      complement:
+        'Privacy was treated as part of the experience from the start: clear consent, plain-language policy and terms, and options to download or delete all data at any time.',
+    },
     contexto: {
       label: 'Context',
       title: 'Understanding the project context and the people involved.',
@@ -1044,6 +1188,22 @@ const caseSectionFallbackTranslations: Record<Exclude<Language, 'pt'>, Record<st
     },
   },
   es: {
+    'criador-cv': {
+      label: 'Creador de CV',
+      title: 'Un currículum listo para los sistemas de selección.',
+      intro:
+        'Muchas personas llegaban sin un currículum actualizado, por eso Technode sumó un creador que puede empezar de cero, desde el currículum ya enviado o desde el PDF del perfil de LinkedIn.',
+      complement:
+        'La vista previa se actualiza mientras se edita, y el PDF final usa una columna, texto seleccionable y títulos de sección comunes, el formato que mejor leen los sistemas de selección.',
+    },
+    privacidade: {
+      label: 'Privacidad',
+      title: 'Un currículum lleva la vida de una persona.',
+      intro:
+        'Nombre, teléfono, dirección y documentos no necesitan salir del navegador para encontrar vacantes. Antes del análisis, el texto del currículum se anonimiza.',
+      complement:
+        'La privacidad fue parte de la experiencia desde el inicio: consentimiento claro, política y términos en lenguaje simple, y opciones para descargar o eliminar todos los datos.',
+    },
     contexto: {
       label: 'Contexto',
       title: 'Entender el contexto del proyecto y las personas involucradas.',
@@ -1254,6 +1414,31 @@ const caseSectionFallbackTranslations: Record<Exclude<Language, 'pt'>, Record<st
 };
 
 const caseImpactContent: Record<string, CaseImpactContent> = {
+  'impact-technode': {
+    intro:
+      'O Technode ainda está em construção, por isso os resultados serão medidos com o uso real. O produto foi desenhado para gerar impacto em três frentes.',
+    items: [
+      {
+        category: 'Para quem busca vaga',
+        title: 'Menos tempo procurando',
+        text: 'Um único envio de currículo substitui horas de buscas repetidas em diferentes portais.',
+        icon: Clock,
+      },
+      {
+        category: 'Para a decisão',
+        title: 'Candidaturas mais certeiras',
+        text: 'A nota explicada ajuda a pessoa a priorizar as vagas com mais chance de avançar.',
+        icon: Target,
+      },
+      {
+        category: 'Para a confiança',
+        title: 'Dados sob controle',
+        text: 'Anonimização, consentimento e exclusão a qualquer momento deixam a pessoa no controle das suas informações.',
+        icon: ShieldCheck,
+      },
+    ],
+    note: 'Projeto em andamento: este case será atualizado com dados de uso e aprendizados das próximas versões.',
+  },
   'impact-app-remaza': {
     intro:
       'A solução reuniu tarefas importantes da jornada do consorciado em uma experiência única, tornando o acesso aos serviços mais simples e previsível.',
@@ -2195,6 +2380,122 @@ const consorcioRemazaSections: CaseSection[] = [
   },
 ];
 
+const technodeSections: CaseSection[] = [
+  {
+    id: 'contexto',
+    label: 'Contexto',
+    title: 'Procurar emprego virou um trabalho em tempo integral.',
+    intro:
+      'Quem está em busca de uma nova oportunidade passa horas alternando entre portais, lendo títulos que não combinam com o seu perfil e tentando adivinhar se vale a pena se candidatar.',
+    complement:
+      'O Technode nasceu de uma ideia simples: inverter essa lógica. A pessoa envia o currículo uma única vez e o produto faz a curadoria, mostrando as vagas abertas que realmente combinam com a sua experiência.',
+    extraParagraphs: [
+      'É um produto próprio, idealizado e construído por mim, que está em desenvolvimento e evolui a cada nova versão publicada.',
+    ],
+    visual: 'technode-context',
+  },
+  {
+    id: 'desafio',
+    label: 'Desafio',
+    title: 'Transformar um currículo em uma lista de vagas em que a pessoa confie.',
+    intro:
+      'Buscar vagas não era o problema principal. O desafio era fazer a recomendação ser compreensível: uma lista ordenada sem explicação não gera confiança, e uma porcentagem solta não ajuda ninguém a decidir.',
+    complement:
+      'Ao mesmo tempo, o produto precisava aceitar currículos em formatos diferentes, como PDF, Word e o PDF exportado do LinkedIn, sem pedir que a pessoa preenchesse formulários longos antes de ver qualquer resultado.',
+    visual: 'technode-challenge',
+  },
+  {
+    id: 'atuacao',
+    label: 'Atuação',
+    title: 'Da ideia ao produto no ar.',
+    intro:
+      'Conduzi o Technode de ponta a ponta: definição do problema, recorte do MVP, jornadas, arquitetura da informação, interface, nome e identidade visual.',
+    complement:
+      'O produto foi construído em ciclos curtos. Cada decisão foi publicada, testada no uso real e ajustada, do layout dos cards no celular até a forma de explicar a nota de cada vaga.',
+    visual: 'technode-scope',
+  },
+  {
+    id: 'usabilidade',
+    label: 'Usabilidade',
+    title: 'Do CV às vagas, sem formulário no caminho.',
+    intro:
+      'A primeira tela pede uma única ação: soltar o currículo. O cadastro vem depois, com link de acesso por e-mail ou conta Google, para que a pessoa veja valor antes de criar uma conta.',
+    complement:
+      'Cada vaga recebe uma nota de S a D. Um toque na nota abre o motivo, separado em cargo, competências, senioridade e localidade, para que a pessoa entenda por que aquela vaga apareceu para ela.',
+    extraParagraphs: [
+      'Toda vaga aberta pelo botão "Candidatar-se" entra em um histórico de candidaturas, onde a pessoa acompanha o andamento de cada processo sem precisar de uma planilha paralela.',
+    ],
+    visual: 'technode-usability',
+  },
+  {
+    id: 'criador-cv',
+    label: 'Criador de CV',
+    title: 'Um currículo pronto para os sistemas de triagem.',
+    intro:
+      'Muitas pessoas chegavam sem um currículo atualizado. Por isso, o Technode ganhou um criador de CV que pode começar do zero, a partir do currículo já enviado ou do PDF do perfil do LinkedIn.',
+    complement:
+      'A prévia é atualizada enquanto a pessoa edita, e o PDF final tem uma coluna, texto selecionável e títulos de seção comuns, o formato que os sistemas de triagem das empresas leem melhor. Dois modelos, Neon e Sóbrio, atendem perfis e contextos diferentes.',
+    visual: 'technode-cv',
+  },
+  {
+    id: 'experiencia-mobile',
+    label: 'Experiência mobile',
+    title: 'Pensado para quem procura vaga pelo celular.',
+    intro:
+      'Muita gente procura vaga pelo celular, nos intervalos do dia. No mobile, o resumo do perfil fica recolhido para que as vagas apareçam logo na primeira tela.',
+    complement:
+      'As vagas mais compatíveis aparecem em fileiras com rolagem lateral, os filtros ficam fixos e compactos no topo e a lista completa pode ser varrida rapidamente, com nota e tags em uma única linha.',
+    visual: 'technode-mobile',
+  },
+  {
+    id: 'design-system',
+    label: 'Identidade visual',
+    title: 'Uma identidade neon para um tema que costuma ser cinza.',
+    intro:
+      'Produtos de recrutamento costumam ser corporativos e frios. O Technode adotou uma estética retrô e neon, com pôr do sol, ciano e rosa, para tornar a busca mais leve e fácil de lembrar.',
+    complement:
+      'Para manter a leitura confortável, o fundo recebe um véu escuro, os metadados usam fonte monoespaçada e cada empresa ganha um degradê próprio nos cards, o que ajuda a reconhecer vagas da mesma empresa de relance.',
+    visual: 'technode-identity',
+  },
+  {
+    id: 'privacidade',
+    label: 'Privacidade',
+    title: 'Um currículo carrega a vida de uma pessoa.',
+    intro:
+      'Nome, telefone, endereço e documentos não precisam sair do navegador para que o produto encontre vagas. Antes da análise, o texto do CV é anonimizado e só as informações profissionais seguem adiante.',
+    complement:
+      'A privacidade foi tratada como parte da experiência desde o início: consentimento claro na primeira tela, política e termos em linguagem simples, e opções para baixar ou excluir todos os dados a qualquer momento.',
+    visual: 'technode-privacy',
+  },
+  {
+    id: 'impacto',
+    label: 'Impacto',
+    title: 'O impacto que o Technode busca gerar',
+    intro: caseImpactContent['impact-technode'].intro,
+    visual: 'impact-technode',
+  },
+  {
+    id: 'aprendizado',
+    label: 'Aprendizado',
+    title: 'Confiança é a principal funcionalidade de um produto de recomendação.',
+    intro:
+      'O maior aprendizado foi perceber que a qualidade da recomendação vale pouco se a pessoa não entende de onde ela vem. Mostrar o motivo de cada nota mudou a forma como as vagas eram lidas.',
+    complement:
+      'Construir um produto próprio também reforçou o valor de publicar cedo e ajustar rápido: muitos detalhes só apareceram quando o produto passou a ser usado de verdade, principalmente no celular.',
+    visual: 'none',
+  },
+  {
+    id: 'conclusao',
+    label: 'Conclusão',
+    title: 'Um produto em construção, com um propósito claro.',
+    intro:
+      'O Technode organiza a busca por emprego em uma jornada curta: enviar o currículo, ver as vagas que combinam, entender o porquê de cada nota e acompanhar as candidaturas.',
+    complement:
+      'O projeto segue em evolução, com novas fontes de vagas e melhorias que nascem do uso real. A ideia continua a mesma: devolver às pessoas o tempo que a procura por emprego costuma tomar.',
+    visual: 'none',
+  },
+];
+
 const frestoParticipation = [
   {
     icon: Palette,
@@ -2822,6 +3123,99 @@ const consorcioRemazaOpportunityImages: CaseImageItem[] = [
     caption: 'Trabalhe conosco amplia os caminhos para candidatos interessados na organização.',
   },
 ];
+
+const technodeAudience: IconListItem[] = [
+  { icon: Search, text: 'Profissionais em busca de recolocação' },
+  { icon: BriefcaseBusiness, text: 'Quem quer mudar de empresa sem perder tempo' },
+  { icon: FileUser, text: 'Quem ainda não tem um currículo atualizado' },
+  { icon: Smartphone, text: 'Pessoas que procuram vagas pelo celular' },
+];
+
+const technodeNeeds: IconListItem[] = [
+  { icon: Target, text: 'Encontrar vagas que combinam com o seu perfil' },
+  { icon: Gauge, text: 'Entender por que uma vaga combina ou não' },
+  { icon: ListChecks, text: 'Acompanhar as candidaturas em um só lugar' },
+  { icon: FileText, text: 'Ter um CV pronto para os sistemas de triagem' },
+  { icon: ShieldCheck, text: 'Saber que seus dados pessoais estão protegidos' },
+];
+
+const technodeScope: IconListItem[] = [
+  { icon: Sparkles, text: 'Concepção do produto e recorte do MVP' },
+  { icon: Network, text: 'Arquitetura da informação e jornadas' },
+  { icon: MousePointer2, text: 'UX/UI para desktop e celular' },
+  { icon: Palette, text: 'Nome, logo e identidade visual' },
+  { icon: Gauge, text: 'Regras da nota de compatibilidade' },
+  { icon: ShieldCheck, text: 'Privacidade e LGPD desde o início' },
+];
+
+const technodeHeroImage: CaseImageItem = {
+  src: '/assets/projects/hero-technode.webp',
+  alt: 'Tela inicial do Technode com o logo neon e o campo para enviar o currículo',
+  caption: 'Tela inicial do Technode.',
+};
+
+const technodeImages = {
+  inicio: {
+    src: '/assets/projects/technode/01-inicio.webp',
+    alt: 'Tela inicial do Technode com o campo para arrastar o currículo',
+    caption: 'A primeira tela pede uma única ação: enviar o currículo.',
+  },
+  vagas: {
+    src: '/assets/projects/technode/02-vagas.webp',
+    alt: 'Painel de vagas do Technode com o resumo do perfil, filtros e cards com nota de compatibilidade',
+    caption: 'Perfil lido do CV à esquerda, filtros no topo e vagas ordenadas pela compatibilidade.',
+  },
+  nota: {
+    src: '/assets/projects/technode/03-nota.webp',
+    alt: 'Janela que explica a nota de compatibilidade de uma vaga',
+    caption: 'A nota vem acompanhada do motivo: cargo, competências, senioridade e localidade.',
+  },
+  candidaturas: {
+    src: '/assets/projects/technode/04-candidaturas.webp',
+    alt: 'Tela Minhas candidaturas com o status de cada processo seletivo',
+    caption: 'O histórico de candidaturas acompanha cada processo, da candidatura à proposta.',
+  },
+  cv: {
+    src: '/assets/projects/technode/05-criador-cv.webp',
+    alt: 'Criador de CV do Technode com o formulário e a prévia do currículo',
+    caption: 'Edição e prévia lado a lado, com dados importados do LinkedIn.',
+  },
+  cvSobrio: {
+    src: '/assets/projects/technode/06-criador-cv-sobrio.webp',
+    alt: 'Criador de CV do Technode com o modelo Sóbrio selecionado',
+    caption: 'O modelo Sóbrio atende contextos mais formais.',
+  },
+  mobileInicio: {
+    src: '/assets/projects/technode/07-mobile-inicio.webp',
+    alt: 'Tela inicial do Technode no celular',
+    caption: 'Envio do currículo no celular.',
+  },
+  mobileVagas: {
+    src: '/assets/projects/technode/08-mobile-vagas.webp',
+    alt: 'Vagas mais compatíveis em fileiras com rolagem lateral no celular',
+    caption: 'Fileiras de vagas com rolagem lateral.',
+  },
+  mobileLista: {
+    src: '/assets/projects/technode/09-mobile-lista.webp',
+    alt: 'Lista com todas as vagas no celular, com nota e tags em uma linha',
+    caption: 'Lista completa, fácil de varrer.',
+  },
+  mobileCandidaturas: {
+    src: '/assets/projects/technode/10-mobile-candidaturas.webp',
+    alt: 'Histórico de candidaturas no celular',
+    caption: 'Candidaturas sempre à mão.',
+  },
+  mobileCvEditar: {
+    src: '/assets/projects/technode/11-mobile-cv-editar.webp',
+    alt: 'Criador de CV no celular, na aba de edição',
+    caption: 'No celular, edição e prévia ficam em abas.',
+  },
+  mobileCvPrevia: {
+    src: '/assets/projects/technode/12-mobile-cv-previa.webp',
+    alt: 'Prévia do currículo no celular',
+    caption: 'Prévia do PDF no celular.',
+  },
+} satisfies Record<string, CaseImageItem>;
 
 const contextOverviewImage: CaseImageItem = {
   src: '/assets/projects/app-remaza/01-app.webp',
@@ -4248,9 +4642,188 @@ function ConsorcioRemazaOpportunitiesVisualBlock() {
   );
 }
 
+const technodePrivacyItems: IconListItem[] = [
+  { icon: Lock, text: 'Nome, contatos e documentos não saem do navegador' },
+  { icon: ShieldCheck, text: 'Consentimento claro antes de enviar o CV' },
+  { icon: FileText, text: 'Política e termos em linguagem simples' },
+  { icon: UserRoundCog, text: 'Baixar ou excluir todos os dados a qualquer momento' },
+];
+
+const technodePalette = [
+  { name: 'Noite', hex: '#0c0717' },
+  { name: 'Rosa', hex: '#ff2e88' },
+  { name: 'Laranja', hex: '#ff8a3d' },
+  { name: 'Ciano', hex: '#2de2e6' },
+  { name: 'Roxo', hex: '#7b2cff' },
+];
+
+const technodeTypography = [
+  { name: 'Righteous', use: 'Títulos e marca' },
+  { name: 'Inter', use: 'Textos e interface' },
+  { name: 'Space Mono', use: 'Metadados, filtros e etiquetas' },
+];
+
+function TechnodeStepStrip({ steps }: { steps: string[] }) {
+  const { language } = useI18n();
+
+  return (
+    <div className="grid gap-3 border-y border-[var(--cinza-claro)] py-6 dark:border-[var(--blue-padrao)] sm:grid-cols-3">
+      {steps.map((step, index) => (
+        <div key={step} className="flex items-center gap-3">
+          <span className="caption font-extrabold text-[var(--tradewind-escuro)] dark:text-[var(--blue-border)]">
+            {String(index + 1).padStart(2, '0')}
+          </span>
+          <p className="font-display text-base font-extrabold text-[var(--blue-padrao)] dark:text-white">{translateCaseText(step, language)}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function TechnodeContextBlock() {
+  return (
+    <CaseContextBlock
+      leftTitle="Para quem"
+      leftItems={technodeAudience}
+      rightTitle="O que a pessoa precisa"
+      rightItems={technodeNeeds}
+      image={technodeImages.inicio}
+    />
+  );
+}
+
+function TechnodeChallengeVisualBlock() {
+  return (
+    <div className="mt-12">
+      <CaseImageSlot image={technodeImages.vagas} aspectClass="aspect-[16/10]" />
+    </div>
+  );
+}
+
+function TechnodeUsabilityVisualBlock() {
+  return (
+    <div className="mt-12 grid gap-10">
+      <TechnodeStepStrip steps={['Envie o currículo', 'Veja as vagas com nota', 'Acompanhe as candidaturas']} />
+      <div className="grid items-start gap-[30px] md:grid-cols-2">
+        <CaseImageSlot image={technodeImages.nota} aspectClass="aspect-[16/10]" />
+        <CaseImageSlot image={technodeImages.candidaturas} aspectClass="aspect-[16/10]" />
+      </div>
+    </div>
+  );
+}
+
+function TechnodeCvVisualBlock() {
+  return (
+    <div className="mt-12 grid gap-[30px]">
+      <TechnodeStepStrip steps={['Comece do zero ou importe', 'Edite com prévia ao vivo', 'Baixe o PDF pronto']} />
+      <CaseImageSlot image={technodeImages.cv} aspectClass="aspect-[36/25]" />
+      <div className="grid items-start gap-[30px] md:grid-cols-[1.45fr_1fr]">
+        <CaseImageSlot image={technodeImages.cvSobrio} aspectClass="aspect-[36/25]" />
+        <div className="grid grid-cols-2 gap-[18px]">
+          <CaseImageSlot image={technodeImages.mobileCvEditar} aspectClass="aspect-[390/844]" />
+          <CaseImageSlot image={technodeImages.mobileCvPrevia} aspectClass="aspect-[390/844]" />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TechnodeMobileVisualBlock() {
+  return (
+    <div className="mt-12 grid grid-cols-2 items-start gap-[18px] lg:grid-cols-4">
+      {[technodeImages.mobileInicio, technodeImages.mobileVagas, technodeImages.mobileLista, technodeImages.mobileCandidaturas].map((image) => (
+        <CaseImageSlot key={image.src} image={image} aspectClass="aspect-[390/844]" />
+      ))}
+    </div>
+  );
+}
+
+function TechnodeIdentityVisualBlock() {
+  const { language } = useI18n();
+
+  return (
+    <div className="mt-12 grid gap-[30px]">
+      <div className="relative overflow-hidden rounded-md bg-[#0c0717] shadow-soft">
+        <img
+          src="/assets/projects/hero-technode.webp"
+          alt=""
+          loading="lazy"
+          className="absolute inset-0 h-full w-full object-cover opacity-30"
+          aria-hidden="true"
+        />
+        <div className="relative grid gap-10 px-6 py-10 md:grid-cols-[1.1fr_0.9fr] md:items-center md:px-10 md:py-14">
+          <img
+            src="/assets/projects/technode/logo-technode.svg"
+            alt={translateCaseText('Logo do Technode', language)}
+            loading="lazy"
+            className="w-full max-w-md"
+          />
+          <ul className="grid grid-cols-5 gap-3" aria-label={translateCaseText('Paleta de cores', language)}>
+            {technodePalette.map((color) => (
+              <li key={color.hex} className="grid gap-2">
+                <span
+                  className="block aspect-square rounded-md border border-white/20"
+                  style={{ backgroundColor: color.hex, boxShadow: color.name === 'Noite' ? undefined : `0 0 18px ${color.hex}66` }}
+                  aria-hidden="true"
+                />
+                <span className="font-sans text-xs font-bold text-white">{translateCaseText(color.name, language)}</span>
+                <span className="font-mono text-[10px] uppercase text-white/60">{color.hex}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+      <ul className="grid gap-4 border-y border-[var(--cinza-claro)] py-8 dark:border-[var(--blue-padrao)] sm:grid-cols-3">
+        {technodeTypography.map((font) => (
+          <li key={font.name}>
+            <p className="font-display text-xl font-extrabold text-[var(--blue-padrao)] dark:text-white">{font.name}</p>
+            <p className="mt-1 font-sans text-sm leading-6 text-[var(--cinza-escuro)] dark:text-[var(--cinza-claro)]">{translateCaseText(font.use, language)}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function TechnodePrivacyVisualBlock() {
+  return <ScopeBlock title="Como os dados são tratados" items={technodePrivacyItems} />;
+}
+
 function CaseVisualBlock({ variant }: { variant: string }) {
   if (variant.startsWith('impact-')) {
     return <CaseImpactBlock content={caseImpactContent[variant]} />;
+  }
+
+  if (variant === 'technode-context') {
+    return <TechnodeContextBlock />;
+  }
+
+  if (variant === 'technode-challenge') {
+    return <TechnodeChallengeVisualBlock />;
+  }
+
+  if (variant === 'technode-scope') {
+    return <ScopeBlock title="Escopo de atuação" items={technodeScope} />;
+  }
+
+  if (variant === 'technode-usability') {
+    return <TechnodeUsabilityVisualBlock />;
+  }
+
+  if (variant === 'technode-cv') {
+    return <TechnodeCvVisualBlock />;
+  }
+
+  if (variant === 'technode-mobile') {
+    return <TechnodeMobileVisualBlock />;
+  }
+
+  if (variant === 'technode-identity') {
+    return <TechnodeIdentityVisualBlock />;
+  }
+
+  if (variant === 'technode-privacy') {
+    return <TechnodePrivacyVisualBlock />;
   }
 
   if (variant === 'context') {
@@ -5489,6 +6062,177 @@ function ConsorcioRemazaCasePage() {
   );
 }
 
+function TechnodeCasePage() {
+  const { language } = useI18n();
+  const [activeSection, setActiveSection] = useState(technodeSections[0].id);
+
+  useEffect(() => {
+    const sectionElements = technodeSections
+      .map((section) => document.getElementById(section.id))
+      .filter((section): section is HTMLElement => Boolean(section));
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visibleEntry = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((first, second) => second.intersectionRatio - first.intersectionRatio)[0];
+
+        if (visibleEntry?.target.id) {
+          setActiveSection(visibleEntry.target.id);
+        }
+      },
+      { rootMargin: '-24% 0px -58% 0px', threshold: [0.08, 0.18, 0.32] },
+    );
+
+    sectionElements.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
+  return (
+    <main className="bg-white text-[var(--blue-padrao)] dark:bg-[var(--fundo)] dark:text-white">
+      <section className="app-remaza-hero-scroll relative h-[100svh] w-full overflow-clip bg-[var(--blue-escuro)] text-white md:h-[180vh]">
+        <div className="sticky top-0 h-[100svh] overflow-hidden">
+          {technodeHeroImage.src ? (
+            <img
+              src={technodeHeroImage.src}
+              alt={technodeHeroImage.alt}
+              className="absolute inset-0 h-full w-full scale-[1.04] object-cover object-[50%_20%]"
+              fetchPriority="high"
+            />
+          ) : (
+            <div
+              className="absolute inset-0 flex h-full w-full items-start justify-center bg-[linear-gradient(135deg,#081f33_0%,#14334f_45%,#317c6a_100%)] px-5 pt-36 md:items-center md:px-8 md:pt-0"
+              role="img"
+              aria-label={technodeHeroImage.alt}
+            >
+              <div className="grid min-w-0 w-full max-w-4xl gap-5 opacity-78">
+                <div className="h-20 rounded-md border border-white/22 bg-white/9 backdrop-blur-sm md:h-32" />
+                <div className="grid gap-5 md:grid-cols-[1.1fr_0.9fr]">
+                  <div className="h-44 rounded-md border border-white/22 bg-white/11 backdrop-blur-sm md:h-72" />
+                  <div className="grid gap-5">
+                    <div className="h-20 rounded-md border border-white/18 bg-white/8 backdrop-blur-sm md:h-32" />
+                    <div className="h-20 rounded-md border border-white/18 bg-white/8 backdrop-blur-sm md:h-32" />
+                  </div>
+                </div>
+                <p className="caption hidden max-w-full justify-self-center break-words rounded-md border border-white/24 bg-black/12 px-4 py-3 text-center font-bold uppercase text-white/72 backdrop-blur-sm sm:block">
+                  {technodeHeroImage.placeholder}
+                </p>
+              </div>
+            </div>
+          )}
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(8,31,51,0.08)_0%,rgba(8,31,51,0.34)_42%,rgba(8,31,51,0.92)_100%)]" />
+          <div
+            className="pointer-events-none absolute inset-0 bg-repeat opacity-[0.14] mix-blend-soft-light"
+            style={{ backgroundImage: 'url(/assets/projects/noise-effect.avif)', backgroundSize: 'auto' }}
+            aria-hidden="true"
+          />
+        </div>
+
+        <div className="relative z-10 -mt-[100svh] h-[100svh]">
+          <div className="mx-auto flex h-full max-w-6xl flex-col justify-end px-5 pb-12 pt-10 md:pb-16">
+            <div className="max-w-4xl">
+              <p className="font-display text-base font-extrabold tracking-[0.02em] text-white sm:text-lg md:text-xl">
+                {translateCaseText('Produto próprio · Recrutamento e carreira', language)}
+              </p>
+              <h1 className="mt-5 max-w-3xl font-display text-[clamp(2.18rem,6.8vw,4.2rem)] font-extrabold leading-[0.96] tracking-[0.02em] text-white">
+                {translateCaseText('Technode — Curadoria de vagas', language)}
+              </h1>
+              <p className="mt-6 max-w-2xl font-sans text-base leading-7 text-white/82 sm:mt-7 sm:text-lg sm:leading-8">
+                {translateCaseText('Um produto que lê o currículo de cada pessoa e mostra as vagas abertas que combinam com ela, explicando o porquê de cada recomendação.', language)}
+              </p>
+              <div className="mt-8 grid gap-5 sm:flex sm:flex-wrap sm:items-end sm:gap-x-10">
+                <div>
+                  <p className="caption font-bold uppercase text-white/56">{translateCaseText('Atuação', language)}</p>
+                  <p className="mt-2 font-display text-base font-extrabold text-white sm:text-lg">{translateCaseText('Idealização do produto', language)}</p>
+                  <p className="font-display text-base font-extrabold text-white sm:text-lg">{translateCaseText('Product Design', language)}</p>
+                  <p className="font-display text-base font-extrabold text-white sm:text-lg">{translateCaseText('UX/UI Design', language)}</p>
+                </div>
+                <div>
+                  <p className="caption font-bold uppercase text-white/56">{translateCaseText('Status', language)}</p>
+                  <p className="mt-2 font-display text-base font-extrabold text-white sm:text-lg">{translateCaseText('Em construção', language)}</p>
+                </div>
+                <div>
+                  <p className="caption font-bold uppercase text-white/56">{translateCaseText('Ano', language)}</p>
+                  <p className="mt-2 font-display text-base font-extrabold text-white sm:text-lg">2026</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="sticky top-16 z-40 border-b border-[var(--cinza-claro)] bg-white/95 backdrop-blur-xl md:hidden dark:border-[var(--blue-padrao)] dark:bg-[var(--fundo)]/95">
+        <nav className="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-5 py-4" aria-label="Navegação do case Technode">
+          {technodeSections.map((section) => (
+            <a
+              key={section.id}
+              href={`#${section.id}`}
+              className={`shrink-0 rounded-md border px-3 py-2 font-display text-xs font-bold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--tradewind-padrao)] ${
+                activeSection === section.id
+                  ? 'border-[var(--tradewind-padrao)] bg-[var(--tradewind-padrao)] text-[var(--blue-escuro)]'
+                  : 'border-[var(--cinza-claro)] text-[var(--blue-padrao)] dark:border-[var(--blue-padrao)] dark:text-[var(--blue-border)]'
+              }`}
+            >
+              {translateCaseText(section.label, language)}
+            </a>
+          ))}
+        </nav>
+      </section>
+
+      <section className="app-remaza-case-content relative z-20 bg-white py-16 dark:bg-[var(--fundo)] md:-mt-[80vh] md:py-24">
+        <ProjectCaseContentHeader currentTitle="Technode — Curadoria de vagas" currentHref="/projetos/technode" />
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 md:grid-cols-[14rem_minmax(0,1fr)] lg:grid-cols-[16rem_minmax(0,1fr)]">
+          <aside className="hidden md:block">
+            <div className="sticky top-24 grid gap-8">
+              <a
+                href={getLocalizedHref(language, '/', '#projetos')}
+                className="inline-flex w-fit items-center gap-2 rounded-md border border-[var(--blue-padrao)] bg-white px-4 py-3 font-display text-xs font-bold text-[var(--blue-padrao)] transition hover:border-[var(--tradewind-padrao)] hover:text-[var(--tradewind-escuro)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--tradewind-padrao)] focus-visible:ring-offset-4 dark:border-[var(--blue-border)] dark:bg-transparent dark:text-[var(--blue-border)] dark:focus-visible:ring-offset-[var(--fundo)]"
+              >
+                <ArrowLeft size={16} />
+                {translateCaseText('Voltar', language)}
+              </a>
+
+              <nav className="grid gap-1 border-l border-[var(--cinza-claro)] pl-4 dark:border-[var(--blue-padrao)]" aria-label="Navegação do case Technode">
+                {technodeSections.map((section) => (
+                  <a
+                    key={section.id}
+                    href={`#${section.id}`}
+                    className={`rounded-sm px-3 py-2 font-display text-sm font-bold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--tradewind-padrao)] ${
+                      activeSection === section.id
+                        ? 'bg-[var(--surface-hover)] text-[var(--tradewind-escuro)] dark:bg-[var(--blue-padrao)] dark:text-gray-100'
+                        : 'text-[var(--cinza-escuro)] hover:bg-[var(--surface-hover)] hover:text-[var(--blue-padrao)] dark:text-[var(--blue-border)] dark:hover:text-white'
+                    }`}
+                    aria-current={activeSection === section.id ? 'true' : undefined}
+                  >
+                    {translateCaseText(section.label, language)}
+                  </a>
+                ))}
+              </nav>
+            </div>
+          </aside>
+
+          <div className="min-w-0">
+            {technodeSections.map((section, index) => (
+              <section
+                key={section.id}
+                id={section.id}
+                className={`scroll-mt-28 first:pt-0 ${
+                  section.visual === 'none' ? 'py-12 md:py-14' : 'py-20 md:py-20'
+                }`}
+              >
+                <article className="grid gap-10">
+                  <CaseSectionText section={section} index={index} />
+                  <CaseVisualBlock variant={section.visual} />
+                </article>
+              </section>
+            ))}
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
 export function ProjectCasePage({ slug }: ProjectCasePageProps) {
   if (slug === 'app-remaza') {
     return <AppRemazaCasePage />;
@@ -5512,6 +6256,10 @@ export function ProjectCasePage({ slug }: ProjectCasePageProps) {
 
   if (slug === 'consorcio-remaza') {
     return <ConsorcioRemazaCasePage />;
+  }
+
+  if (slug === 'technode') {
+    return <TechnodeCasePage />;
   }
 
   return <GenericProjectCasePage slug={slug} />;

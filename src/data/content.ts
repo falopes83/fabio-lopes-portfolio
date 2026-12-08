@@ -6,7 +6,7 @@ export const languages: Record<Language, string> = {
   es: 'ES',
 };
 
-export const projectSlugs = ['app-remaza', 'fresto', 'moto-remaza', 'gamp21', 'daitan', 'consorcio-remaza'];
+export const projectSlugs = ['technode', 'app-remaza', 'fresto', 'moto-remaza', 'gamp21', 'daitan', 'consorcio-remaza'];
 
 const sharedImages = {
   projects: [
@@ -16,6 +16,7 @@ const sharedImages = {
     '/assets/projeto-04-gamp21.webp',
     '/assets/projeto-05-daitan.webp',
     '/assets/projeto-06-remaza.webp',
+    '/assets/projeto-07-technode.webp',
   ],
   services: [
     '/assets/servicos-1-uxui.png',
@@ -92,6 +93,13 @@ export const dictionary = {
       line2: 'Todas começaram com uma pergunta que precisava ser respondida.',
     },
     projects: [
+      {
+        title: 'Technode — Curadoria de vagas',
+        tags: ['Produto próprio', 'Recrutamento', 'Carreira'],
+        description:
+          'Um produto que lê o currículo de cada pessoa e mostra as vagas abertas que combinam com ela, explicando o porquê de cada recomendação e ajudando a acompanhar cada candidatura.',
+        image: sharedImages.projects[6],
+      },
       {
         title: 'Aplicativo para gestão de consórcio',
         tags: ['Plataforma digital', 'Experiência do Cliente', 'Serviços Financeiros'],
@@ -380,6 +388,13 @@ export const dictionary = {
     },
     projects: [
       {
+        title: 'Technode — Job curation',
+        tags: ['Own product', 'Recruitment', 'Career'],
+        description:
+          'A product that reads each person\'s résumé and shows the open positions that match it, explaining the reason behind every recommendation and helping track each application.',
+        image: sharedImages.projects[6],
+      },
+      {
         title: 'Consortium management app',
         tags: ['Digital platform', 'Customer Experience', 'Financial Services'],
         description:
@@ -666,6 +681,13 @@ export const dictionary = {
       line2: 'Todas empezaron con una pregunta que necesitaba respuesta.',
     },
     projects: [
+      {
+        title: 'Technode — Curaduría de vacantes',
+        tags: ['Producto propio', 'Reclutamiento', 'Carrera'],
+        description:
+          'Un producto que lee el currículum de cada persona y muestra las vacantes abiertas que coinciden con ella, explicando el porqué de cada recomendación y ayudando a seguir cada postulación.',
+        image: sharedImages.projects[6],
+      },
       {
         title: 'Aplicación para gestión de consorcio',
         tags: ['Plataforma digital', 'Experiencia del Cliente', 'Servicios Financieros'],
