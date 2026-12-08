@@ -106,6 +106,18 @@ export const caseSeo: CaseSeo[] = [
     image: '/assets/projects/hero-daitan.webp',
   },
   {
+    slug: 'technode',
+    name: 'Technode — Curadoria de vagas',
+    indexable: true,
+    title: 'Technode | Curadoria de vagas — Case de Product Design',
+    description:
+      'Case de Product Design do Technode, produto próprio que lê o currículo, mostra vagas compatíveis com nota explicada e ajuda a acompanhar candidaturas.',
+    ogTitle: 'Technode — Curadoria de vagas',
+    ogDescription:
+      'Conheça a ideia e o processo de design de um produto que transforma o currículo em uma lista de vagas em que a pessoa confia.',
+    image: '/assets/projects/hero-technode.webp',
+  },
+  {
     slug: 'consorcio-remaza',
     name: 'Consórcio Remaza',
     indexable: true,
