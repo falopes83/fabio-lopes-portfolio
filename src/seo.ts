@@ -138,7 +138,7 @@ const localizedRoutes = supportedLanguages.flatMap((language) =>
 
 export const publicRoutes = [...legacyRoutes, ...localizedRoutes];
 export const indexableRoutes = supportedLanguages.flatMap((language) =>
-  ['/', ...caseSeo.filter((item) => item.indexable).map((item) => `/projetos/${item.slug}`)].map((contentPath) =>
+  ['/', '/projetos', ...caseSeo.filter((item) => item.indexable).map((item) => `/projetos/${item.slug}`)].map((contentPath) =>
     getLocalizedPath(language, contentPath),
   ),
 );
@@ -294,6 +294,29 @@ export function getSeoConfig(pathname: string): SeoConfig {
     };
   }
 
+  if (cleanPath === '/projetos') {
+    const intro = dictionary[language].projectsIntro;
+    const breadcrumbs = [
+      { name: 'Home', item: getLocalizedPath(language, '/') },
+      { name: intro.eyebrow, item: getLocalizedPath(language, '/projetos') },
+    ];
+
+    return {
+      path: getLocalizedPath(language, '/projetos'),
+      language,
+      htmlLang: htmlLangByLanguage[language],
+      title: intro.seoTitle,
+      description: intro.seoDescription,
+      canonical: localizedAbsoluteUrl(language, '/projetos'),
+      alternates: alternateLinks('/projetos'),
+      ogType: 'website',
+      ogImage: absoluteUrl(dictionary[language].projects[0].image),
+      twitterCard: 'summary_large_image',
+      breadcrumbs,
+      structuredData: [breadcrumbSchema(breadcrumbs)].filter(Boolean) as StructuredData[],
+    };
+  }
+
   const caseItem = caseSeo.find((item) => cleanPath === `/projetos/${item.slug}`);
 
   if (caseItem) {
@@ -303,7 +326,7 @@ export function getSeoConfig(pathname: string): SeoConfig {
     const description = language === 'pt' ? caseItem.description : translatedProject.description;
     const breadcrumbs = [
       { name: 'Home', item: getLocalizedPath(language, '/') },
-      { name: dictionary[language].projectsIntro.eyebrow, item: `${getLocalizedPath(language, '/')}#projetos` },
+      { name: dictionary[language].projectsIntro.eyebrow, item: getLocalizedPath(language, '/projetos') },
       { name: translatedProject.title, item: getLocalizedPath(language, `/projetos/${caseItem.slug}`) },
     ];
 

@@ -3972,7 +3972,7 @@ function ProjectBreadcrumb({ currentTitle, currentHref, inverted = false }: { cu
         &gt;
       </span>
       <a
-        href={getLocalizedHref(language, '/', '#projetos')}
+        href={getLocalizedHref(language, '/projetos')}
         className={`rounded-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${
           inverted ? 'focus-visible:ring-offset-[var(--blue-escuro)]' : 'focus-visible:ring-offset-white dark:focus-visible:ring-offset-[var(--fundo)]'
         } ${linkClass}`}

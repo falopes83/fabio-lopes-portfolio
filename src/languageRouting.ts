@@ -15,7 +15,7 @@ export const ogLocaleByLanguage: Record<Language, string> = {
   es: 'es_ES',
 };
 
-export const contentRoutes = ['/', ...projectSlugs.map((slug) => `/projetos/${slug}`)];
+export const contentRoutes = ['/', '/projetos', ...projectSlugs.map((slug) => `/projetos/${slug}`)];
 
 export type RouteInfo = {
   pathname: string;

@@ -36,7 +36,7 @@ export function ProjectCard({ index, project }: ProjectCardProps) {
       </a>
 
       <div className="mt-5">
-        <p className="inline-flex rounded-full bg-[var(--blue-escuro)] px-3 py-1 font-sans text-xs font-semibold leading-none text-white/62">
+        <p className="inline-block rounded-xl bg-[var(--blue-escuro)] px-3 py-1.5 font-sans text-xs font-semibold leading-snug text-white/62">
           {project.tags.join(' · ')}
         </p>
         <h3 className="mt-5 font-display text-2xl font-extrabold tracking-[0.02em] text-white">{project.title}</h3>
@@ -75,7 +75,7 @@ export function FeaturedProjectCard({ index, project }: ProjectCardProps) {
       </a>
 
       <div>
-        <p className="inline-flex rounded-full bg-[var(--blue-escuro)] px-3 py-1 font-sans text-xs font-semibold leading-none text-white/62">
+        <p className="inline-block rounded-xl bg-[var(--blue-escuro)] px-3 py-1.5 font-sans text-xs font-semibold leading-snug text-white/62">
           {project.tags.join(' · ')}
         </p>
         <h3 className="mt-5 font-display text-3xl font-extrabold tracking-[0.02em] text-white md:text-4xl">{project.title}</h3>
