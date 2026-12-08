@@ -40,6 +40,14 @@ function HomePage() {
   );
 }
 
+function ProjectsListPage() {
+  return (
+    <main>
+      <ProjectsSection variant="all" />
+    </main>
+  );
+}
+
 function NotFoundPage() {
   return (
     <main className="bg-gradient-to-b from-mist to-white text-[var(--blue-escuro)] dark:from-[var(--fundo)] dark:to-[#020e1a] dark:text-white">
@@ -61,7 +69,7 @@ function NotFoundPage() {
             Voltar para a home
           </a>
           <a
-            href="/#projetos"
+            href="/pt/projetos"
             className="inline-flex min-h-12 items-center justify-center rounded-md border border-[var(--blue-padrao)] px-5 py-3 font-display text-base font-semibold text-[var(--blue-padrao)] transition hover:border-[var(--tradewind-padrao)] hover:text-[var(--tradewind-escuro)] dark:border-[var(--blue-border)] dark:text-[var(--blue-border)]"
           >
             Ver projetos
@@ -76,6 +84,7 @@ export default function App({ initialPath = '/' }: AppProps) {
   const [path, setPath] = useState(() => getCurrentPath(initialPath));
   const routeInfo = getRouteInfo(path);
   const projectSlug = routeInfo.contentPath.match(/^\/projetos\/([^/]+)\/?$/)?.[1];
+  const isProjectsList = routeInfo.contentPath === '/projetos';
   const seoConfig = getSeoConfig(path);
   const isKnownRoute = isPublicRoute(path);
 
@@ -92,7 +101,8 @@ export default function App({ initialPath = '/' }: AppProps) {
         <SEO config={seoConfig} />
         <Header />
         {isKnownRoute && projectSlug ? <ProjectCasePage slug={projectSlug} /> : null}
-        {isKnownRoute && !projectSlug ? <HomePage /> : null}
+        {isKnownRoute && isProjectsList ? <ProjectsListPage /> : null}
+        {isKnownRoute && !projectSlug && !isProjectsList ? <HomePage /> : null}
         {!isKnownRoute ? <NotFoundPage /> : null}
         <Footer />
         <FloatingContact />

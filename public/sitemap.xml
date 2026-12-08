@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://falopes.com.br/pt</loc></url>
+  <url><loc>https://falopes.com.br/pt/projetos</loc></url>
   <url><loc>https://falopes.com.br/pt/projetos/app-remaza</loc></url>
   <url><loc>https://falopes.com.br/pt/projetos/fresto</loc></url>
   <url><loc>https://falopes.com.br/pt/projetos/moto-remaza</loc></url>
@@ -9,6 +10,7 @@
   <url><loc>https://falopes.com.br/pt/projetos/consorcio-remaza</loc></url>
   <url><loc>https://falopes.com.br/pt/projetos/technode</loc></url>
   <url><loc>https://falopes.com.br/en</loc></url>
+  <url><loc>https://falopes.com.br/en/projetos</loc></url>
   <url><loc>https://falopes.com.br/en/projetos/app-remaza</loc></url>
   <url><loc>https://falopes.com.br/en/projetos/fresto</loc></url>
   <url><loc>https://falopes.com.br/en/projetos/moto-remaza</loc></url>
@@ -17,6 +19,7 @@
   <url><loc>https://falopes.com.br/en/projetos/consorcio-remaza</loc></url>
   <url><loc>https://falopes.com.br/en/projetos/technode</loc></url>
   <url><loc>https://falopes.com.br/es</loc></url>
+  <url><loc>https://falopes.com.br/es/projetos</loc></url>
   <url><loc>https://falopes.com.br/es/projetos/app-remaza</loc></url>
   <url><loc>https://falopes.com.br/es/projetos/fresto</loc></url>
   <url><loc>https://falopes.com.br/es/projetos/moto-remaza</loc></url>

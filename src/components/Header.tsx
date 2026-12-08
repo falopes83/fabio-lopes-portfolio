@@ -1,6 +1,6 @@
 import { ChevronDown, Menu, Moon, Sun, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { languages, Language, projectSlugs } from '../data/content';
+import { languages, Language } from '../data/content';
 import { useI18n } from '../i18n';
 import { getLocalizedHref } from '../languageRouting';
 import { openContactForm } from '../utils/contact';
@@ -185,27 +185,13 @@ export function Header() {
         <nav className="hidden items-center gap-8 text-sm font-semibold text-ink/70 md:flex dark:text-[var(--cinza-claro)]">
           {t.navItems.map((item) =>
             isProjectsItem(item) ? (
-              <div key={item} className="group relative py-5">
-                <a
-                  href={getLocalizedHref(language, '/', '#projetos')}
-                  className="inline-flex items-center gap-1 transition-colors duration-300 hover:text-teal dark:hover:text-[var(--tradewind-border)]"
-                >
-                  {item}
-                  <ChevronDown size={14} className="transition-transform duration-300 group-hover:rotate-180" />
-                </a>
-                <div className="invisible absolute left-1/2 top-[calc(100%-6px)] z-50 w-64 -translate-x-1/2 translate-y-2 rounded-md border border-ocean/10 bg-white p-2 opacity-0 shadow-soft transition duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 dark:border-[var(--blue-border)] dark:bg-[var(--fundo)]">
-                  {t.projects.map((project, index) => (
-                    <a
-                      key={project.title}
-                      href={getLocalizedHref(language, `/projetos/${projectSlugs[index]}`)}
-                      className="flex items-center justify-between gap-2 rounded px-3 py-3 font-display text-sm font-bold text-[var(--blue-padrao)] transition hover:bg-[var(--blue-claro)] dark:text-white dark:hover:bg-white/10"
-                    >
-                      <span>{project.title}</span>
-                      {index === 0 && <NewProjectBadge label={t.projectsIntro.newShort} />}
-                    </a>
-                  ))}
-                </div>
-              </div>
+              <a
+                key={item}
+                href={getLocalizedHref(language, '/projetos')}
+                className="transition-colors duration-300 hover:text-teal dark:hover:text-[var(--tradewind-border)]"
+              >
+                {item}
+              </a>
             ) : (
               <a
                 key={item}
@@ -244,28 +230,14 @@ export function Header() {
           <nav className="mx-auto grid max-w-6xl gap-3 text-sm font-bold text-[var(--blue-padrao)] dark:text-[var(--cinza-claro)]">
             {t.navItems.map((item) =>
               isProjectsItem(item) ? (
-                <div key={item} className="grid gap-2">
-                  <a
-                    href={getLocalizedHref(language, '/', '#projetos')}
-                    onClick={() => setIsOpen(false)}
-                    className="transition-colors duration-300 hover:text-teal dark:hover:text-[var(--tradewind-border)]"
-                  >
-                    {item}
-                  </a>
-                  <div className="grid gap-1 pl-4">
-                    {t.projects.map((project, index) => (
-                      <a
-                        key={project.title}
-                        href={getLocalizedHref(language, `/projetos/${projectSlugs[index]}`)}
-                        onClick={() => setIsOpen(false)}
-                        className="flex items-center gap-2 py-1 font-display text-xs font-semibold text-[var(--cinza-escuro)] transition-colors duration-300 hover:text-teal dark:text-white dark:hover:text-[var(--tradewind-border)]"
-                      >
-                        {project.title}
-                        {index === 0 && <NewProjectBadge label={t.projectsIntro.newShort} />}
-                      </a>
-                    ))}
-                  </div>
-                </div>
+                <a
+                  key={item}
+                  href={getLocalizedHref(language, '/projetos')}
+                  onClick={() => setIsOpen(false)}
+                  className="transition-colors duration-300 hover:text-teal dark:hover:text-[var(--tradewind-border)]"
+                >
+                  {item}
+                </a>
               ) : (
                 <a
                   key={item}
@@ -303,10 +275,3 @@ export function Header() {
   );
 }
 
-function NewProjectBadge({ label }: { label: string }) {
-  return (
-    <span className="shrink-0 rounded-full bg-[var(--tradewind-padrao)] px-2 py-0.5 font-sans text-[10px] font-bold uppercase leading-4 tracking-[0.04em] text-[var(--blue-escuro)]">
-      {label}
-    </span>
-  );
-}

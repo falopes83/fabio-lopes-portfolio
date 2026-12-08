@@ -93,6 +93,11 @@ export const dictionary = {
       line2: 'Todas começaram com uma pergunta que precisava ser respondida.',
       newBadge: 'Novo projeto',
       newShort: 'Novo',
+      seeOthers: 'Ver outros cases',
+      listTitle: 'Todos os projetos',
+      listText: 'Cases de UX e Product Design, do mais recente ao mais antigo.',
+      seoTitle: 'Projetos | Fabio Lopes — UX & Product Designer',
+      seoDescription: 'Todos os cases de UX e Product Design de Fabio Lopes: aplicativos, sites, sistemas e produtos digitais.',
     },
     projects: [
       {
@@ -389,6 +394,11 @@ export const dictionary = {
       line2: 'All started with a question that needed an answer.',
       newBadge: 'New project',
       newShort: 'New',
+      seeOthers: 'See other cases',
+      listTitle: 'All projects',
+      listText: 'UX and Product Design cases, from the most recent to the oldest.',
+      seoTitle: 'Projects | Fabio Lopes — UX & Product Designer',
+      seoDescription: 'All UX and Product Design cases by Fabio Lopes: apps, websites, systems and digital products.',
     },
     projects: [
       {
@@ -685,6 +695,11 @@ export const dictionary = {
       line2: 'Todas empezaron con una pregunta que necesitaba respuesta.',
       newBadge: 'Nuevo proyecto',
       newShort: 'Nuevo',
+      seeOthers: 'Ver otros casos',
+      listTitle: 'Todos los proyectos',
+      listText: 'Casos de UX y Product Design, del más reciente al más antiguo.',
+      seoTitle: 'Proyectos | Fabio Lopes — UX & Product Designer',
+      seoDescription: 'Todos los casos de UX y Product Design de Fabio Lopes: aplicaciones, sitios, sistemas y productos digitales.',
     },
     projects: [
       {
