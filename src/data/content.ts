@@ -91,6 +91,8 @@ export const dictionary = {
       title: 'Criações e cases',
       line1: 'Algumas nasceram de uma ideia. Outras de uma necessidade.',
       line2: 'Todas começaram com uma pergunta que precisava ser respondida.',
+      newBadge: 'Novo projeto',
+      newShort: 'Novo',
     },
     projects: [
       {
@@ -385,6 +387,8 @@ export const dictionary = {
       title: 'Creations and Creatures',
       line1: 'Some were born from an idea. Others from a need.',
       line2: 'All started with a question that needed an answer.',
+      newBadge: 'New project',
+      newShort: 'New',
     },
     projects: [
       {
@@ -679,6 +683,8 @@ export const dictionary = {
       title: 'Creaciones y Criaturas',
       line1: 'Algunas nacieron de una idea. Otras de una necesidad.',
       line2: 'Todas empezaron con una pregunta que necesitaba respuesta.',
+      newBadge: 'Nuevo proyecto',
+      newShort: 'Nuevo',
     },
     projects: [
       {
