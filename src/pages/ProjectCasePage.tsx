@@ -2390,6 +2390,7 @@ const technodeSections: CaseSection[] = [
     complement:
       'O Technode nasceu de uma ideia simples: inverter essa lógica. A pessoa envia o currículo uma única vez e o produto faz a curadoria, mostrando as vagas abertas que realmente combinam com a sua experiência.',
     extraParagraphs: [
+      'Quem procura emprego já vive um momento de ansiedade e tensão. Por isso, a ideia central é que a pessoa não precise se preocupar com formulários: basta usar o próprio currículo, a ferramenta de apresentação que ela já tem, de forma simples e clara, e ter a segurança de que pode ter chances reais em alguma vaga.',
       'É um produto próprio, idealizado e construído por mim, que está em desenvolvimento e evolui a cada nova versão publicada.',
     ],
     visual: 'technode-context',
@@ -2419,7 +2420,7 @@ const technodeSections: CaseSection[] = [
     label: 'Usabilidade',
     title: 'Do CV às vagas, sem formulário no caminho.',
     intro:
-      'A primeira tela pede uma única ação: soltar o currículo. O cadastro vem depois, com link de acesso por e-mail ou conta Google, para que a pessoa veja valor antes de criar uma conta.',
+      'A primeira tela pede uma única ação: soltar o currículo. Nada de formulários longos para quem já está sob pressão. O cadastro vem depois, com link de acesso por e-mail ou conta Google, para que a pessoa veja suas chances reais antes de criar uma conta.',
     complement:
       'Cada vaga recebe uma nota de S a D. Um toque na nota abre o motivo, separado em cargo, competências, senioridade e localidade, para que a pessoa entenda por que aquela vaga apareceu para ela.',
     extraParagraphs: [
